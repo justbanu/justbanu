@@ -4,7 +4,13 @@ I build small Java applications and test how AI can help students work through a
 
 ## Languages
 
-![C++](https://img.shields.io/badge/C%2B%2B-223242?style=flat-square&logo=cplusplus&logoColor=86D7BB) ![Java](https://img.shields.io/badge/Java-223242?style=flat-square&logo=openjdk&logoColor=86D7BB) ![C](https://img.shields.io/badge/C-223242?style=flat-square&logo=c&logoColor=86D7BB) ![Python](https://img.shields.io/badge/Python-223242?style=flat-square&logo=python&logoColor=86D7BB)
+<br>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,c,py" alt="C++, Java, C, and Python" />
+</p>
+
+<hr>
 
 ## Selected work
 
