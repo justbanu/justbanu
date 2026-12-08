@@ -1,6 +1,4 @@
-![Banu Agil Triyanto. Information Systems and Technology student at ITB.](banner.svg)
-
-I build small Java applications and test how AI can help students work through a problem.
+hi
 
 ## Languages
 
