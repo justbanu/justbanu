@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 296" width="1200" height="296" role="img" aria-labelledby="title description">
+  <title id="title">Banu Agil Triyanto</title>
+  <desc id="description">Information Systems and Technology student at ITB</desc>
+  <rect x="0" y="0" width="1200" height="296" rx="20" fill="#111c28"/>
+  <path d="M64 62h44" stroke="#86d7bb" stroke-width="4"/>
+  <g font-family="Inter, system-ui, -apple-system, sans-serif">
+    <text x="64" y="138" fill="#f4f8fa" font-size="54" font-weight="650">Banu Agil Triyanto</text>
+    <text x="67" y="190" fill="#afc1ce" font-size="24">Information Systems and Technology at ITB</text>
+  </g>
+  <g fill="none" stroke="#334958" stroke-width="2">
+    <path d="M795 64h340M795 106h340M795 148h340M795 190h340M795 232h340"/>
+    <path d="M825 54v188M895 54v188M965 54v188M1035 54v188M1105 54v188"/>
+  </g>
+  <g fill="none" stroke="#86d7bb" stroke-width="3" stroke-linejoin="round">
+    <path d="M825 190h70v-42h70v-42h140M965 148h70v42h70"/>
+    <circle cx="825" cy="190" r="8" fill="#111c28"/>
+    <circle cx="965" cy="148" r="8" fill="#111c28"/>
+    <circle cx="1105" cy="106" r="8" fill="#86d7bb"/>
+    <circle cx="1105" cy="190" r="8" fill="#111c28"/>
+  </g>
+</svg>
